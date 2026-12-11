@@ -20,14 +20,14 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230B2A4A'/%3E%3Cpolygon points='32,10 52,25 44,50 20,50 12,25' fill='none' stroke='%23F2711C' stroke-width='4'/%3E%3Cpolygon points='32,20 44,29 40,43 24,43 20,29' fill='%231F6FD1'/%3E%3C/svg%3E">
+<link rel="icon" href="https://www.google.com/s2/favicons?domain=briedge.co.jp&amp;sz=64">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --navy:#0B2A4A;--navy2:#123C68;--blue:#1F6FD1;--sky:#EAF3FB;--sky2:#D6E8F7;
-  --orange:#F2711C;--orange2:#D85E0F;--yellow:#FFF27A;
+  --navy:#10375E;--navy2:#123C68;--blue:#1F5A99;--sky:#EAF3FB;--sky2:#D6E8F7;
+  --orange:#10375E;--orange2:#0B2340;--yellow:#D3E1F0;
   --ink:#1D2A36;--ink-soft:#4B5A68;--ink-mute:#7C8894;--line:#DCE3EA;--bg:#F4F7FA;--surface:#fff;--surface-2:#EEF2F6;--surface-3:#F4F7FA;
   --sans:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
 }
@@ -45,9 +45,9 @@ h1,h2,h3{color:var(--navy);font-weight:700;margin:0;line-height:1.4}
 .kick{display:inline-block;background:var(--navy);color:#fff;font-size:12.5px;font-weight:700;padding:4px 12px;border-radius:4px}
 .title{font-size:24px;color:var(--navy);margin:10px 0 6px;line-height:1.4;font-weight:700}
 .sub{color:var(--ink-soft);font-size:14.5px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--sans);font-size:16px;font-weight:700;padding:15px 30px;border-radius:999px;border:none;cursor:pointer;transition:.15s}
-.btn-primary{background:var(--orange);color:#fff;box-shadow:0 5px 0 var(--orange2)}
-.btn-primary:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--orange2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--sans);font-size:16px;font-weight:700;padding:15px 30px;border-radius:6px;border:none;cursor:pointer;transition:.15s}
+.btn-primary{background:var(--orange);color:#fff;box-shadow:0 2px 6px rgba(16,26,54,.16)}
+.btn-primary:hover{transform:translateY(2px);box-shadow:0 2px 6px rgba(16,26,54,.16)}
 .btn-primary:disabled{opacity:.35;transform:none;cursor:default}
 .btn-ghost{background:#fff;color:var(--navy);border:2px solid var(--navy)}
 .arw{font-size:18px}
@@ -95,7 +95,7 @@ h1,h2,h3{color:var(--navy);font-weight:700;margin:0;line-height:1.4}
 @media(max-width:420px){.hd .lg small{display:none}.hd .lg{font-size:17px}}
 .tier-hero .band{margin-top:10px;font-size:14px;color:var(--navy)}
 .tier-hero .band b{font-size:22px;font-weight:900}
-.tS{color:#B8860B}.tA{color:var(--blue)}.tB{color:var(--navy)}.tC{color:var(--ink-soft)}
+.tS{color:#10375E}.tA{color:var(--blue)}.tB{color:var(--navy)}.tC{color:var(--ink-soft)}
 .rgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
 @media(max-width:640px){.rgrid{grid-template-columns:1fr}}
 .rpanel{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff}
@@ -122,13 +122,24 @@ h1,h2,h3{color:var(--navy);font-weight:700;margin:0;line-height:1.4}
 .done{text-align:center;padding:20px 0}
 .done .ic{width:64px;height:64px;border-radius:50%;background:var(--sky);color:var(--blue);font-size:30px;font-weight:900;display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
 </style>
+<style id="rebrand">
+h1,h2,.pt h3,.tier-hero .tier,.ih-title{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;letter-spacing:.01em}
+.ylogo{display:inline-flex;align-items:center;gap:7px;vertical-align:middle;line-height:1}
+.ylm{width:26px;height:26px;flex:none;display:block}
+.ylt{font-family:"Noto Serif JP","Hiragino Mincho ProN",serif;font-weight:700;font-size:21px;color:#10375E;letter-spacing:.02em;white-space:nowrap}
+.ylt b{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:.8em;color:#1F5A99;margin-left:1px}
+.btn:hover{transform:none;filter:brightness(1.12)}
+.logo .ylogo,.lg .ylogo{display:inline-flex!important;margin:0!important}
+.logo .ylt,.lg .ylt{display:inline!important;margin:0!important;font-size:21px!important;font-weight:700!important;color:#10375E!important}
+.logo .ylt b,.lg .ylt b{font-size:.8em}
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MS8LC34M" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <div class="hd">
-  <a class="lg" href="./">役員候補度診断<small>運営：ブライエッジ株式会社</small></a>
+  <a class="lg" href="./"><span class="ylogo"><svg class="ylm" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="4" fill="#10375E"/><rect x="6" y="17" width="4" height="5" fill="#fff" opacity=".5"/><rect x="12" y="12.5" width="4" height="9.5" fill="#fff" opacity=".75"/><rect x="18" y="7" width="4" height="15" fill="#fff"/></svg><span class="ylt">役員<b>.com</b></span></span><small>運営：ブライエッジ株式会社</small></a>
   <span style="font-size:12px;color:var(--ink-mute);white-space:nowrap">登録不要</span>
 </div>
 
@@ -426,7 +437,7 @@ function renderResult(){
  const tl=document.getElementById('tierLink');tl.href='column/'+TL[0]+'.html';tl.innerHTML='<small>あなたの結果（'+t.n+'）向けの読み物</small>'+TL[1]+' ›';
  drawRadar([a.pl,a.keiei,a.org,a.phase,a.senmon],TAT_AVG);
  drawBars([['事業・PL責任',a.pl,TAT_AVG[0]],['経営への近さ',a.keiei,TAT_AVG[1]],['組織マネジメント',a.org,TAT_AVG[2]]]);
- document.getElementById('benchLegend').innerHTML='<span style="color:#1F6FD1">&#9646;</span> あなた ／ <span style="color:#F2711C">&#9646;</span> 役員の目標プロファイル';
+ document.getElementById('benchLegend').innerHTML='<span style="color:#1F5A99">&#9646;</span> あなた ／ <span style="color:#10375E">&#9646;</span> 役員の目標プロファイル';
  const axesArr=[['pl',a.pl],['keiei',a.keiei],['org',a.org],['phase',a.phase],['senmon',a.senmon]].sort((x,y)=>y[1]-x[1]);
  // 強み：上位2軸 × 役職 × 水準（50パターンの完成文から選択）
  const strong=axesArr.slice(0,2);
@@ -440,7 +451,7 @@ function renderResult(){
  const WGT={pl:.25,keiei:.25,org:.20,phase:.10,senmon:.20};
  const weak=axesArr.slice().sort((x,y)=>(TAT_AVG[TIDX[y[0]]]-y[1])*WGT[y[0]]-(TAT_AVG[TIDX[x[0]]]-x[1])*WGT[x[0]]).slice(0,2);
  const uind=(function(){for(var i=0;i<QS.length;i++){if(QS[i].key==='industry'&&ans[i]!=null)return QS[i].o[ans[i]][0];}return null;})();
- const items=weak.map((w,i)=>{var nt=NEXT[w[0]][a.roleIdx];if(w[0]==='pl'&&w[1]<20)nt='予算や数字に責任を持つ経験が、まだ少ない段階です。まずは担当範囲の予算やコストを自分で持つ役割を取り、その次に売上・利益に責任を持つポジションへ広げていきましょう。金額の大きさより「自分の数字を動かした」実績が、次の評価軸になります。';var htm='<div style="margin-bottom:2px"><b>'+(i+1)+'.</b> '+nt+'</div>';var sn=pickAch(w[0],uind);if(sn)htm+='<div style="margin:0 0 '+(i===0?10:2)+'px 16px;font-size:12px;color:#6E7580;border-left:3px solid #F2711C;padding-left:8px;color:#4B5A68">埋め方の例：'+sn+'</div>';return htm;});
+ const items=weak.map((w,i)=>{var nt=NEXT[w[0]][a.roleIdx];if(w[0]==='pl'&&w[1]<20)nt='予算や数字に責任を持つ経験が、まだ少ない段階です。まずは担当範囲の予算やコストを自分で持つ役割を取り、その次に売上・利益に責任を持つポジションへ広げていきましょう。金額の大きさより「自分の数字を動かした」実績が、次の評価軸になります。';var htm='<div style="margin-bottom:2px"><b>'+(i+1)+'.</b> '+nt+'</div>';var sn=pickAch(w[0],uind);if(sn)htm+='<div style="margin:0 0 '+(i===0?10:2)+'px 16px;font-size:12px;color:#6E7580;border-left:3px solid #10375E;padding-left:8px;color:#4B5A68">埋め方の例：'+sn+'</div>';return htm;});
  document.getElementById('rNext').innerHTML=items.join('');
 }
 const TYPE_NAMES={pl:'事業ドライバー型',keiei:'経営参謀型',org:'組織構築型',phase:'変革リーダー型',senmon:'スペシャリスト型'};
@@ -452,7 +463,7 @@ function drawRadar(v,tat,elId){
  for(let i=0;i<n;i++){const a=-Math.PI/2+i*2*Math.PI/n;axis+='<line x1="'+cx+'" y1="'+cy+'" x2="'+(cx+Math.cos(a)*R)+'" y2="'+(cy+Math.sin(a)*R)+'" stroke="#DCE3EA"/>';
    const lx=cx+Math.cos(a)*(R+15),ly=cy+Math.sin(a)*(R+15);axis+='<text x="'+lx+'" y="'+(ly+4)+'" font-size="10" fill="#7C8894" text-anchor="middle" font-family="Noto Sans JP">'+labels[i]+'</text>';
    const rr=R*v[i]/100;pts+=(cx+Math.cos(a)*rr)+','+(cy+Math.sin(a)*rr)+' ';if(tat){var tr=R*tat[i]/100;tpts+=(cx+Math.cos(a)*tr)+','+(cy+Math.sin(a)*tr)+' ';}}
- var _lab=['PL','経営','組織','フェーズ','専門'];var _df=tat?_lab.map(function(l,i){var d=Math.round(v[i]-tat[i]);return '<b style=\'color:#0B2A4A;font-weight:700\'>'+l+'</b> '+(d>0?'+':(d<0?'\u2212':'\u00b1'))+Math.abs(d);}).join('\u3000'):'';document.getElementById(elId||'radar').innerHTML='<svg viewBox="0 0 220 205" width="100%">'+grid+axis+'<polygon points="'+tpts+'" fill="none" stroke="#F2711C" stroke-width="2" stroke-dasharray="5 3"/>'.replace(/^/,tat?'':'')+'<polygon points="'+pts+'" fill="rgba(31,111,209,.22)" stroke="#1F6FD1" stroke-width="2.4"/>'+'</svg>'+(tat?'<div style="font-size:11px;color:var(--ink-mute);margin-top:6px"><span style="color:#1F6FD1">&#9646;</span> あなた \uff0f <span style="color:#F2711C">\u256c\u256c</span> 役員の目標プロファイル</div><div style="font-size:11.5px;color:var(--ink-soft);margin-top:6px;line-height:1.7">目標との差 \u2500 '+_df+'</div>':'');
+ var _lab=['PL','経営','組織','フェーズ','専門'];var _df=tat?_lab.map(function(l,i){var d=Math.round(v[i]-tat[i]);return '<b style=\'color:#10375E;font-weight:700\'>'+l+'</b> '+(d>0?'+':(d<0?'\u2212':'\u00b1'))+Math.abs(d);}).join('\u3000'):'';document.getElementById(elId||'radar').innerHTML='<svg viewBox="0 0 220 205" width="100%">'+grid+axis+'<polygon points="'+tpts+'" fill="none" stroke="#10375E" stroke-width="2" stroke-dasharray="5 3"/>'.replace(/^/,tat?'':'')+'<polygon points="'+pts+'" fill="rgba(31,111,209,.22)" stroke="#1F5A99" stroke-width="2.4"/>'+'</svg>'+(tat?'<div style="font-size:11px;color:var(--ink-mute);margin-top:6px"><span style="color:#1F5A99">&#9646;</span> あなた \uff0f <span style="color:#10375E">\u256c\u256c</span> 役員の目標プロファイル</div><div style="font-size:11.5px;color:var(--ink-soft);margin-top:6px;line-height:1.7">目標との差 \u2500 '+_df+'</div>':'');
 }
 function drawBars(rows){document.getElementById('bars').innerHTML=rows.map(function(r){return '<div class="bar"><div class="n"><span>'+r[0]+'</span><span>'+r[1]+'</span></div><div class="t"><div class="u" style="width:'+r[1]+'%"></div><div class="avg" style="left:'+r[2]+'%"></div></div></div>';}).join('');}
 </script>
