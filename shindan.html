@@ -140,7 +140,7 @@ h1,h2,h3{color:var(--navy);font-weight:700;margin:0;line-height:1.4}
       <h1 class="ih-title">あなたは役員候補として、<br>いま<em>どこにいるのか</em>。</h1>
       <p class="ih-sub">18問・約5分。5つの軸で役員候補度をスコア化し、役員の目標プロファイルとの差と、次に埋めるべき経験までその場で表示します。</p>
       <button class="btn btn-primary" onclick="startQ()">無料で診断をはじめる <span class="arw">›</span></button>
-      <div class="ih-checks"><span>無料</span><span>会員登録不要</span><span>結果はその場で表示</span><span>約5分</span></div>
+      <div class="ih-checks"><span>無料</span><span>会員登録不要</span><span>結果はメール入力後すぐ表示</span><span>約5分</span></div>
       <div class="ih-ph"><img src="img/col-briedge-1.jpg" alt="面談で話すスーツ姿の男性"></div>
       <p class="ih-note">回答は統計化・匿名化のうえ活用します（個人が特定される形では公開されません）。運営：ブライエッジ株式会社</p>
     </div>
@@ -178,7 +178,7 @@ h1,h2,h3{color:var(--navy);font-weight:700;margin:0;line-height:1.4}
         </div>
         <div>
           <input type="email" placeholder="name@company.com" id="email">
-          <label class="consent"><input type="checkbox" checked> 回答の統計化・匿名化での活用に同意（必須）</label>
+          <label class="consent"><input type="checkbox" id="gAgree" checked> 回答の統計化・匿名化での活用に同意（必須）</label>
           <label class="consent"><input type="checkbox" id="optMail"> 役員・経営幹部の非公開求人やキャリア情報の案内をメールで受け取る（任意）</label>
           <label class="consent"><input type="checkbox" id="optConsult"> キャリア相談の案内を希望する（任意）</label>
           <button class="btn btn-primary" style="width:100%;justify-content:center;margin-top:4px" onclick="submitLead()">結果を見る <span class="arw">&rsaquo;</span></button>
@@ -209,6 +209,7 @@ h1,h2,h3{color:var(--navy);font-weight:700;margin:0;line-height:1.4}
       <div class="cta2">
         <button class="btn btn-primary" style="flex:1;justify-content:center" onclick="consultClick()">役員人材の専門家にキャリア相談する（無料）</button>
       </div>
+      <a class="tlink" href="nenshu.html#start" onclick="dl('shindan_to_nenshu')" style="margin-top:14px"><small>あわせて確かめる（6問・約1分）</small>役員になったら年収はいくら？ 役員年収診断 ›</a>
       <div style="text-align:center;margin-top:12px"><button class="link-btn" onclick="shareClick()">結果を匿名でシェアする</button></div>
       <div class="nav-row" style="margin-top:18px">
         <button class="link-btn" onclick="go('s-intro')">&lsaquo; 最初から</button>
@@ -263,7 +264,7 @@ const QS=[
    o:[['課長／マネージャー',40],['部長',55],['本部長／事業部長',65],['執行役員候補／VP',75],['執行役員／取締役／CxO',88]]},
  {key:'industry',type:'sel',axis:'rec',ph:'プロフィール',t:'業界は？',o:[['IT・SaaS／インターネット',0],['メーカー・製造',0],['金融',0],['商社・流通・小売',0],['その他',0]]},
  {key:'age',type:'sel',axis:'rec',ph:'プロフィール',t:'年代は？',o:[['30代後半',0],['40代前半',0],['40代後半',0],['50代',0]]},
- {key:'func',type:'sel',axis:'rec',ph:'プロフィール',t:'専門領域（職能）は？',help:'タイプ分類に使用（スコアには影響しません）',
+ {key:'func',type:'sel',axis:'rec',ph:'プロフィール',t:'専門領域（職能）は？',help:'相談のときの参考に使います（点数には影響しません）',
    o:[['事業・営業・マーケ',0],['プロダクト・開発',0],['経営企画',0],['財務・経理',0],['人事・組織',0]]},
  /* B. 組織マネジメント（3） */
  {type:'num',axis:'org',ph:'組織マネジメント',t:'直接マネジメントした最大人数は？',unit:'名',ph2:'例：15',thr:[[0,10],[1,35],[6,60],[21,80],[51,95]]},
@@ -281,8 +282,8 @@ const QS=[
  {type:'sel',axis:'phase',ph:'事業フェーズ・変革',t:'経験した事業フェーズは？',o:[['安定・成熟事業のみ',45],['拡大期を経験',50],['IPO準備・上場を経験',78],['0→1の立ち上げを含む複数',92]]},
  {type:'sel',axis:'phase',ph:'事業フェーズ・変革',t:'資金調達・M&A・IPOへの関与の深さは？',o:[['いずれも関与なし',40],['同席・一部を担当',55],['主体的に関与',78],['責任者として完遂',92]]},
  /* F. 専門・市場価値（2）＋ 前向きな締め */
- {type:'sel',axis:'senmon',ph:'専門・市場価値',t:'現役職での経験年数は？',o:[['1年未満',50],['1〜3年',60],['4〜6年',70],['7年〜',80]]},
- {key:'income',type:'sel',axis:'senmon',ph:'専門・市場価値',t:'現在の年収は？',help:'センシティブ項目のためレンジ',o:[['〜800万',30],['800〜1200万',55],['1200〜2000万',78],['2000万〜',92]]},
+ {type:'sel',axis:'senmon',ph:'専門・市場価値',t:'現役職での経験年数は？',o:[['1年未満',55],['1〜3年',70],['4〜6年',70],['7年〜',58]]},
+ {key:'income',type:'sel',axis:'senmon',ph:'専門・市場価値',t:'現在の年収は？',help:'センシティブ項目のためレンジ',o:[['〜800万',45],['800〜1200万',60],['1200〜2000万',75],['2000万〜',88]]},
  {key:'goal',type:'sel',axis:'rec',ph:'志向',t:'目指すポジション・志向は？',help:'今後のキャリアの方向性（キャリア相談にも活用）',o:[['現職位を継続',0],['執行役員を目指す',0],['取締役・CxOを目指す',0],['事業責任者を目指す',0],['まだ決めていない',0]]},
 ];
 const ROLE_LABELS=['課長／マネージャー','部長','本部長／事業部長','執行役員候補／VP','執行役員／取締役／CxO'];
@@ -303,6 +304,7 @@ function postForm(payload){
 function submitLead(){
   var em=(document.getElementById('email')||{}).value||'';
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){alert('メールアドレスを入力してください');return;}
+  if(!document.getElementById('gAgree').checked){alert('回答の活用への同意が必要です');return;}
   var r=computeAxes();
   dl('diag_lead_submit',{lead_role:ansLabel('role'),lead_income:ansLabel('income'),lead_goal:ansLabel('goal'),lead_tier:tierOf(r.comp).n});
   postForm({_subject:'【役員候補度診断】診断完了',type:'lead',email:em,role:ansLabel('role'),industry:ansLabel('industry'),age:ansLabel('age'),income:ansLabel('income'),goal:ansLabel('goal'),tier:tierOf(r.comp).n,score:r.comp,axes:JSON.stringify({pl:r.pl,keiei:r.keiei,org:r.org,phase:r.phase,senmon:r.senmon}),opt_mail:!!(document.getElementById('optMail')||{}).checked,opt_consult:!!(document.getElementById('optConsult')||{}).checked});
@@ -319,9 +321,9 @@ function sendConsult(){
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){alert('メールアドレスを入力してください');return;}
   if(!document.getElementById('cAgree').checked){alert('プライバシーポリシーへの同意が必要です');return;}
   var b=document.getElementById('cSend');b.disabled=true;
-  var r=lastResult||computeAxes();
+  var r=lastResult;var nen=null;try{nen=sessionStorage.getItem('yk_nenshu');}catch(x){}
   dl('diag_consult_submit',{lead_role:ansLabel('role'),lead_goal:ansLabel('goal')});
-  postForm({_subject:'【役員候補度診断】キャリア相談の申込',type:'consult',name:document.getElementById('cName').value,email:em,tel:document.getElementById('cTel').value,topic:document.getElementById('cTopic').value,note:document.getElementById('cNote').value,role:ansLabel('role'),industry:ansLabel('industry'),age:ansLabel('age'),income:ansLabel('income'),goal:ansLabel('goal'),tier:tierOf(r.comp).n,score:r.comp,axes:JSON.stringify({pl:r.pl,keiei:r.keiei,org:r.org,phase:r.phase,senmon:r.senmon})}).then(function(){b.disabled=false;go('s-done');});
+  postForm({_subject:'【役員候補度診断】キャリア相談の申込',type:'consult',name:document.getElementById('cName').value,email:em,tel:document.getElementById('cTel').value,topic:document.getElementById('cTopic').value,note:document.getElementById('cNote').value,role:ansLabel('role'),industry:ansLabel('industry'),age:ansLabel('age'),income:ansLabel('income'),goal:ansLabel('goal'),tier:r?tierOf(r.comp).n:'',score:r?r.comp:'',axes:r?JSON.stringify({pl:r.pl,keiei:r.keiei,org:r.org,phase:r.phase,senmon:r.senmon}):'',nenshu:nen||''}).then(function(){b.disabled=false;go('s-done');});
 }
 function shareClick(){
   dl('diag_share_click');
@@ -336,7 +338,7 @@ function fillGate(){var r=computeAxes();var arr=[['pl',r.pl],['keiei',r.keiei],[
  drawRadar([r.pl,r.keiei,r.org,r.phase,r.senmon],TAT_AVG,'gRadar');}
 function go(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0);}
 dl('diag_intro_view');
-function hashEntry(){var h=location.hash;if(h==='#start'){startQ();}else if(h==='#consult'){dl('diag_consult_click',{cta_pos:'column'});go('s-consult');}}
+function hashEntry(){var h=location.hash;if(h==='#start'){startQ();}else if(h==='#consult'){dl('diag_consult_click',{cta_pos:document.referrer.indexOf('nenshu')>=0?'nenshu':'column'});try{var e=sessionStorage.getItem('yk_email');if(e&&!document.getElementById('cEmail').value)document.getElementById('cEmail').value=e;}catch(x){}go('s-consult');}}
 window.addEventListener('DOMContentLoaded',hashEntry);window.addEventListener('hashchange',hashEntry);
 function startQ(){dl('diag_start');ans=new Array(QS.length).fill(null);cur=0;go('s-q');renderQ();}
 function renderQ(){
@@ -374,9 +376,14 @@ function computeAxes(){
    if(q.type==='sel'){if(ans[i]==null)return;s=q.o[ans[i]][1];}else{const v=parseFloat(ans[i]);if(isNaN(v))return;if(q.axis==='pl'&&v===0)return;s=scoreNum(v,q.thr);}
    acc[q.axis].push(s);});
  const mean=a=>a.length?Math.round(a.reduce((x,y)=>x+y,0)/a.length):0;
- const ax={pl:mean(acc.pl),keiei:mean(acc.keiei),org:mean(acc.org),phase:mean(acc.phase),senmon:mean(acc.senmon)};
- ax.comp=Math.round(ax.pl*.25+ax.keiei*.25+ax.org*.20+ax.phase*.10+ax.senmon*.20);ax.roleIdx=roleIdx;return ax;
+ const ax={};['pl','keiei','org','phase','senmon'].forEach(function(k){ax[k]=acc[k].length?Math.round(rel(k,acc[k].reduce(function(x,y){return x+y;},0)/acc[k].length)*100):0;});
+ /* 総合点：5軸の重みづけ平均（0〜100）を30〜100点に置く。課長・部長クラスが受ける前提で、いちばん下を30点とする（2026-12-11） */
+ ax.comp=Math.round(30+0.7*(ax.pl*.25+ax.keiei*.25+ax.org*.20+ax.phase*.10+ax.senmon*.20));ax.roleIdx=roleIdx;return ax;
 }
+/* 軸ごとに取りうる最低点・最高点（選択肢から計算）。強み・次の一手は、この幅の中での位置で選ぶ */
+function axisRange(){var mn={},mx={};['pl','keiei','org','phase','senmon'].forEach(function(k){var lo=[],hi=[];QS.forEach(function(q){if(q.axis!==k)return;var v=q.type==='sel'?q.o.map(function(o){return o[1];}):q.thr.map(function(x){return x[1];});lo.push(Math.min.apply(null,v));hi.push(Math.max.apply(null,v));});var m=function(a){return a.reduce(function(x,y){return x+y;},0)/a.length;};mn[k]=m(lo);mx[k]=m(hi);});return {mn:mn,mx:mx};}
+const AXR=axisRange();
+function rel(k,v){var d=AXR.mx[k]-AXR.mn[k];return d>0?Math.max(0,Math.min(1,(v-AXR.mn[k])/d)):0;}
 function tierOf(c){if(c>=80)return{n:'エグゼクティブ・レディ',c:'tS'};if(c>=65)return{n:'有力候補',c:'tA'};if(c>=50)return{n:'育成途上',c:'tB'};return{n:'基盤形成',c:'tC'};}
 
 
@@ -397,7 +404,7 @@ const NEXT={
  phase:["安定した事業での実行経験は積めていますが、変化の大きい局面の経験が手薄です。拡大期の事業や新規立ち上げの現場に自ら飛び込み、前例のない状況で判断する経験を取りに行きましょう。仕組みの整った環境の外でも成果を出せるかが、次の分かれ目です。","非連続な成長局面（立ち上げ・再建・資本イベント）の当事者経験が次の課題です。IPO準備やM&Aなど変化の大きい場に主体で入り、修羅場での意思決定を自ら経験しましょう。連続的な改善の延長線上では届かない領域こそが、次に越える壁になります。","拡大期の経験はありますが、0→1やIPO・M&Aといった局面の主導経験が次の課題です。新規事業や再編を自ら仕掛け、非連続な成長を設計する機会を意識して狙いましょう。変化を任される側から、変化を自ら起こす側への転換が、ここから明確に問われます。","複数フェーズを経験していますが、全社を巻き込む変革を主導した経験が手薄です。IPOや再編といった転換点でオーナーを務め、社内の抵抗も含めて会社を動かし切る経験を取りましょう。部分の変革から、会社全体の転換を担う力へ段階を上げましょう。","次は、より大きな事業転換や資本イベントを主導していく段階です。事業ポートフォリオの組み替えや提携・買収を自ら設計し、実行と統合まで自ら担いましょう。会社全体の非連続な成長を自ら描き、やり切る力が問われる段階になります。"],
  senmon:["実務の専門性は身についていますが、市場で評価される突出した強みが次の課題です。自分の専門領域をもう一段深め、社外にも通用する実績と数字を自ら作りに行きましょう。社内で通じる力から、市場で選ばれる力への転換が、ここからの大きな分かれ目です。","専門領域での実績はありますが、その価値を言語化して外に示す機会が手薄です。社内外での発信や登壇を通じて『この分野ならこの人』と認知される実績づくりを進めましょう。実績を持っていることと、市場に知られていることは別の力だと捉えましょう。","幅広い経験がある一方で、突き抜けた専門の核がやや弱い状態にあります。自分の代表領域を一つに定め、第一人者と呼ばれる水準まで実績を意識して積み上げましょう。経験の広さは十分に備わっており、次に問われるのは深さと、代えがたい固有性になります。","専門と経営の両面を持ちますが、その専門性を経営レバーへと転換する経験が次の壁です。自分の強みを全社の仕組みや競争力へと組み込む取り組みを、責任者として自ら主導しましょう。個人の武器を会社全体の武器へ変えられるかが焦点になる段階に来ています。","専門性は確立していますが、それを会社全体の競争優位へと昇華させる段階です。自分の領域を経営戦略の中核に据え、他社が真似できない強みとして育て切る動きを、さらに深めましょう。個人の卓越を、会社の持続的な優位性へと変えていく力が問われる段階です。"]
 };
-const ACH_FILL=[{a:"org",ind:"IT・SaaS／インターネット",t:"小さなチームから始め、人に任せて回す仕組みを作りながら組織を拡大した"},{a:"pl",ind:"メーカー・製造",t:"予算管理の役割から、売上に責任を持つ事業リーダーへ手を挙げて移った"},{a:"phase",ind:"メーカー・製造",t:"IPO準備のプロジェクトに主体で入り、非連続な成長を経験した"},{a:"pl",ind:"金融",t:"小さな新規事業のPLを一人で背負い、数字を作る経験を積んだ"},{a:"senmon",ind:"商社・流通・小売",t:"実務の専門を、外部にも通用する形で言語化し発信した"},{a:"phase",ind:"その他",t:"拡大期の修羅場に身を置き、揺れる状況で実行を担い切った"},{a:"pl",ind:"その他",t:"事業の一部から始め、任される損益の範囲を段階的に広げた"},{a:"phase",ind:"IT・SaaS／インターネット",t:"資金調達の実務に入り、事業フェーズの転換を内側から学んだ"},{a:"org",ind:"メーカー・製造",t:"小さなチームから始め、人に任せて回す仕組みを作りながら組織を拡大した"},{a:"phase",ind:"メーカー・製造",t:"安定事業から拡大期の事業へ自ら異動し、変化の局面に飛び込んだ"},{a:"senmon",ind:"金融",t:"専門性を経営の言葉に翻訳し、事業の武器へ転換していった"},{a:"org",ind:"商社・流通・小売",t:"部門を超えた横断組織のリードを引き受け、組織設計を学んだ"},{a:"keiei",ind:"その他",t:"役員の直下で意思決定の過程に入り、経営の判断軸を体で覚えた"},{a:"senmon",ind:"IT・SaaS／インターネット",t:"専門と経営の両面を接続し、領域を競争優位に変えた"},{a:"phase",ind:"IT・SaaS／インターネット",t:"拡大期の修羅場に身を置き、揺れる状況で実行を担い切った"},{a:"pl",ind:"メーカー・製造",t:"管理会計を学び直し、数字で意思決定を語れるよう自分を作り替えた"},{a:"senmon",ind:"メーカー・製造",t:"学び直しで専門の土台を固め、市場価値を高めた"},{a:"pl",ind:"金融",t:"30代で赤字事業のPLを引き受け、コスト構造から作り直して黒字化した"},{a:"pl",ind:"商社・流通・小売",t:"予算管理の役割から、売上に責任を持つ事業リーダーへ手を挙げて移った"},{a:"pl",ind:"その他",t:"小さな新規事業のPLを一人で背負い、数字を作る経験を積んだ"},{a:"org",ind:"その他",t:"部門を超えた横断組織のリードを引き受け、組織設計を学んだ"},{a:"org",ind:"IT・SaaS／インターネット",t:"全社の採用・組織設計に関わり、人と組織を作る側に回った"},{a:"keiei",ind:"IT・SaaS／インターネット",t:"役員の直下で意思決定の過程に入り、経営の判断軸を体で覚えた"},{a:"org",ind:"メーカー・製造",t:"複数チームの統括を任され、利害の異なる組織を束ねた"},{a:"pl",ind:"メーカー・製造",t:"事業の一部から始め、任される損益の範囲を段階的に広げた"},{a:"senmon",ind:"金融",t:"学び直しで専門の土台を固め、市場価値を高めた"},{a:"phase",ind:"金融",t:"資金調達の実務に入り、事業フェーズの転換を内側から学んだ"},{a:"senmon",ind:"商社・流通・小売",t:"自分の代表領域を定め、社内外で第一人者と認知される実績を作った"},{a:"pl",ind:"商社・流通・小売",t:"30代で赤字事業のPLを引き受け、コスト構造から作り直して黒字化した"},{a:"pl",ind:"その他",t:"予算管理の役割から、売上に責任を持つ事業リーダーへ手を挙げて移った"},{a:"senmon",ind:"IT・SaaS／インターネット",t:"一つの領域を深掘りし、余人をもって代えがたい核を作った"},{a:"org",ind:"IT・SaaS／インターネット",t:"部門を超えた横断組織のリードを引き受け、組織設計を学んだ"},{a:"org",ind:"メーカー・製造",t:"全社の採用・組織設計に関わり、人と組織を作る側に回った"},{a:"senmon",ind:"メーカー・製造",t:"実務の専門を、外部にも通用する形で言語化し発信した"},{a:"senmon",ind:"金融",t:"専門と経営の両面を接続し、領域を競争優位に変えた"},{a:"keiei",ind:"商社・流通・小売",t:"取締役会の議案オーナーを引き受け、議決に踏み込む経験を取った"},{a:"org",ind:"その他",t:"小さなチームから始め、人に任せて回す仕組みを作りながら組織を拡大した"},{a:"phase",ind:"IT・SaaS／インターネット",t:"IPO準備のプロジェクトに主体で入り、非連続な成長を経験した"},{a:"senmon",ind:"IT・SaaS／インターネット",t:"専門性を経営の言葉に翻訳し、事業の武器へ転換していった"},{a:"senmon",ind:"メーカー・製造",t:"一つの領域を深掘りし、余人をもって代えがたい核を作った"},{a:"keiei",ind:"金融",t:"役員の直下で意思決定の過程に入り、経営の判断軸を体で覚えた"},{a:"senmon",ind:"商社・流通・小売",t:"専門と経営の両面を接続し、領域を競争優位に変えた"},{a:"pl",ind:"商社・流通・小売",t:"事業の一部から始め、任される損益の範囲を段階的に広げた"},{a:"keiei",ind:"その他",t:"取締役会の議案オーナーを引き受け、議決に踏み込む経験を取った"}];
+const ACH_FILL=[{a:"org",ind:"IT・SaaS／インターネット",t:"小さなチームから始め、人に任せて回る仕組みを作りながら組織を広げる"},{a:"pl",ind:"メーカー・製造",t:"予算管理の役割から、売上に責任を持つ事業リーダーへ手を挙げて移る"},{a:"phase",ind:"メーカー・製造",t:"IPO準備のプロジェクトに主体で入り、非連続な成長の局面を経験する"},{a:"pl",ind:"金融",t:"小さな新規事業のPLを一人で背負い、数字を作る経験を積む"},{a:"senmon",ind:"商社・流通・小売",t:"実務の専門を、社外にも通用する形で言葉にして発信する"},{a:"phase",ind:"その他",t:"拡大期の事業に身を置き、揺れる状況で実行を担い切る"},{a:"pl",ind:"その他",t:"事業の一部から始め、任される損益の範囲を段階的に広げる"},{a:"phase",ind:"IT・SaaS／インターネット",t:"資金調達の実務に入り、事業フェーズの転換を内側から学ぶ"},{a:"org",ind:"メーカー・製造",t:"小さなチームから始め、人に任せて回る仕組みを作りながら組織を広げる"},{a:"phase",ind:"メーカー・製造",t:"安定事業から拡大期の事業へ自ら異動し、変化の局面に入る"},{a:"senmon",ind:"金融",t:"専門性を経営の言葉に翻訳し、事業の武器に変える"},{a:"org",ind:"商社・流通・小売",t:"部門を超えた横断組織のリードを引き受け、組織設計を学ぶ"},{a:"keiei",ind:"その他",t:"役員の直下で意思決定の過程に入り、経営の判断軸を体で覚える"},{a:"senmon",ind:"IT・SaaS／インターネット",t:"専門と経営をつなぎ、自分の領域を会社の競争優位に変える"},{a:"phase",ind:"IT・SaaS／インターネット",t:"拡大期の事業に身を置き、揺れる状況で実行を担い切る"},{a:"pl",ind:"メーカー・製造",t:"管理会計を学び直し、数字で意思決定を語れるようにする"},{a:"senmon",ind:"メーカー・製造",t:"学び直しで専門の土台を固め、社外での値段を上げる"},{a:"pl",ind:"金融",t:"赤字事業のPLを引き受け、コスト構造から作り直して黒字化を担う"},{a:"pl",ind:"商社・流通・小売",t:"予算管理の役割から、売上に責任を持つ事業リーダーへ手を挙げて移る"},{a:"pl",ind:"その他",t:"小さな新規事業のPLを一人で背負い、数字を作る経験を積む"},{a:"org",ind:"その他",t:"部門を超えた横断組織のリードを引き受け、組織設計を学ぶ"},{a:"org",ind:"IT・SaaS／インターネット",t:"全社の採用・組織設計に関わり、人と組織を作る側に回る"},{a:"keiei",ind:"IT・SaaS／インターネット",t:"役員の直下で意思決定の過程に入り、経営の判断軸を体で覚える"},{a:"org",ind:"メーカー・製造",t:"複数チームの統括を引き受け、利害の異なる組織を束ねる"},{a:"pl",ind:"メーカー・製造",t:"事業の一部から始め、任される損益の範囲を段階的に広げる"},{a:"senmon",ind:"金融",t:"学び直しで専門の土台を固め、社外での値段を上げる"},{a:"phase",ind:"金融",t:"資金調達の実務に入り、事業フェーズの転換を内側から学ぶ"},{a:"senmon",ind:"商社・流通・小売",t:"自分の代表領域を決め、社内外で第一人者と認められる実績を作る"},{a:"pl",ind:"商社・流通・小売",t:"赤字事業のPLを引き受け、コスト構造から作り直して黒字化を担う"},{a:"pl",ind:"その他",t:"予算管理の役割から、売上に責任を持つ事業リーダーへ手を挙げて移る"},{a:"senmon",ind:"IT・SaaS／インターネット",t:"一つの領域を深掘りし、余人をもって代えがたい核を作る"},{a:"org",ind:"IT・SaaS／インターネット",t:"部門を超えた横断組織のリードを引き受け、組織設計を学ぶ"},{a:"org",ind:"メーカー・製造",t:"全社の採用・組織設計に関わり、人と組織を作る側に回る"},{a:"senmon",ind:"メーカー・製造",t:"実務の専門を、社外にも通用する形で言葉にして発信する"},{a:"senmon",ind:"金融",t:"専門と経営をつなぎ、自分の領域を会社の競争優位に変える"},{a:"keiei",ind:"商社・流通・小売",t:"取締役会の議案オーナーを引き受け、議決に踏み込む経験を取る"},{a:"org",ind:"その他",t:"小さなチームから始め、人に任せて回る仕組みを作りながら組織を広げる"},{a:"phase",ind:"IT・SaaS／インターネット",t:"IPO準備のプロジェクトに主体で入り、非連続な成長の局面を経験する"},{a:"senmon",ind:"IT・SaaS／インターネット",t:"専門性を経営の言葉に翻訳し、事業の武器に変える"},{a:"senmon",ind:"メーカー・製造",t:"一つの領域を深掘りし、余人をもって代えがたい核を作る"},{a:"keiei",ind:"金融",t:"役員の直下で意思決定の過程に入り、経営の判断軸を体で覚える"},{a:"senmon",ind:"商社・流通・小売",t:"専門と経営をつなぎ、自分の領域を会社の競争優位に変える"},{a:"pl",ind:"商社・流通・小売",t:"事業の一部から始め、任される損益の範囲を段階的に広げる"},{a:"keiei",ind:"その他",t:"取締役会の議案オーナーを引き受け、議決に踏み込む経験を取る"}];
 function pickAch(axis,ind){var p=ACH_FILL.filter(function(x){return x.a===axis;});if(!p.length)return null;var e=p.filter(function(x){return x.ind===ind;});var pool=e.length?e:p;return pool[Math.floor(Math.random()*pool.length)].t;}
 const TIER_TXT=[
  '役員就任に必要な経験がひと通り揃っている水準です。あとは機会と実行で、到達は十分に射程に入っています。',
@@ -424,18 +431,21 @@ function renderResult(){
  // 強み：上位2軸 × 役職 × 水準（50パターンの完成文から選択）
  const strong=axesArr.slice(0,2);
  document.getElementById('rType').textContent=TYPE_NAMES[strong[0][0]];
- const sItems=strong.map((w,i)=>'<div style="margin-bottom:'+(i===0?8:0)+'px"><b>'+(i+1)+'.</b> '+STR[w[0]][a.roleIdx][w[1]>=65?0:1]+'</div>');
- document.getElementById('rStr').innerHTML=sItems.join('');
+ const sItems=strong.filter(w=>w[1]>=30).map((w,i)=>'<div style="margin-bottom:'+(i===0?8:0)+'px"><b>'+(i+1)+'.</b> '+STR[w[0]][a.roleIdx][w[1]>=65?0:1]+'</div>');
+ document.getElementById('rStr').innerHTML=sItems.length?sItems.join(''):'<div>今の回答からは、ほかより突き抜けている軸はまだ見えません。下の「次の一手」のうち、いちばん手が届きやすいものを一つ選んで、そこを最初の強みにしていく段階です。</div>';
  // 次の一手：下位2軸 × 役職（5役職ぶんの完成文から選択）
  const TIDX={pl:0,keiei:1,org:2,phase:3,senmon:4};
  // 次の一手：役員の目標プロファイルとの差（目標−自分）が大きい2軸。画面の差の表示と同じ基準
- const weak=axesArr.slice().sort((x,y)=>(TAT_AVG[TIDX[y[0]]]-y[1])-(TAT_AVG[TIDX[x[0]]]-x[1])).slice(0,2);
+ /* 次の一手：目標との差 × 総合点での重み が大きい順（総合点への効きが大きい穴から） */
+ const WGT={pl:.25,keiei:.25,org:.20,phase:.10,senmon:.20};
+ const weak=axesArr.slice().sort((x,y)=>(TAT_AVG[TIDX[y[0]]]-y[1])*WGT[y[0]]-(TAT_AVG[TIDX[x[0]]]-x[1])*WGT[x[0]]).slice(0,2);
  const uind=(function(){for(var i=0;i<QS.length;i++){if(QS[i].key==='industry'&&ans[i]!=null)return QS[i].o[ans[i]][0];}return null;})();
- const items=weak.map((w,i)=>{var htm='<div style="margin-bottom:2px"><b>'+(i+1)+'.</b> '+NEXT[w[0]][a.roleIdx]+'</div>';var sn=pickAch(w[0],uind);if(sn)htm+='<div style="margin:0 0 '+(i===0?10:2)+'px 16px;font-size:12px;color:#6E7580;border-left:3px solid #F2711C;padding-left:8px;color:#4B5A68">到達者はこう埋めた：'+sn+'</div>';return htm;});
+ const items=weak.map((w,i)=>{var nt=NEXT[w[0]][a.roleIdx];if(w[0]==='pl'&&w[1]<20)nt='予算や数字に責任を持つ経験が、まだ少ない段階です。まずは担当範囲の予算やコストを自分で持つ役割を取り、その次に売上・利益に責任を持つポジションへ広げていきましょう。金額の大きさより「自分の数字を動かした」実績が、次の評価軸になります。';var htm='<div style="margin-bottom:2px"><b>'+(i+1)+'.</b> '+nt+'</div>';var sn=pickAch(w[0],uind);if(sn)htm+='<div style="margin:0 0 '+(i===0?10:2)+'px 16px;font-size:12px;color:#6E7580;border-left:3px solid #F2711C;padding-left:8px;color:#4B5A68">埋め方の例：'+sn+'</div>';return htm;});
  document.getElementById('rNext').innerHTML=items.join('');
 }
 const TYPE_NAMES={pl:'事業ドライバー型',keiei:'経営参謀型',org:'組織構築型',phase:'変革リーダー型',senmon:'スペシャリスト型'};
-const TAT_AVG=[91.7,89.0,84.3,24.7,84.4];
+/* 役員の目標プロファイル（各軸0〜100）。2026-12-11 仮置き【要確認：ブライエッジの支援実績での検証待ち】 */
+const TAT_AVG=[80,78,75,35,70];
 function drawRadar(v,tat,elId){
  const labels=['PL','経営','組織','フェーズ','専門'],cx=110,cy=100,R=70,n=5;let grid='',axis='',pts='',tpts='';
  for(let r=1;r<=3;r++){let p='';for(let i=0;i<n;i++){const a=-Math.PI/2+i*2*Math.PI/n;p+=(cx+Math.cos(a)*R*r/3)+','+(cy+Math.sin(a)*R*r/3)+' ';}grid+='<polygon points="'+p+'" fill="none" stroke="#DCE3EA"/>';}
