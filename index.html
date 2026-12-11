@@ -242,51 +242,128 @@ footer .cp{margin-top:10px;font-size:12px}
 .f-series a small{display:block;color:#F2711C;font-size:11px;margin-top:4px}
 @media(max-width:720px){.f-pros,.f-hero,.f-series{grid-template-columns:1fr}.f-cta{flex-direction:column;align-items:flex-start}.f-cta .f-av{width:72px;height:72px;flex-basis:72px}.f-voice .f-av{width:60px;height:60px;flex-basis:60px}.f-talk .f-av{width:40px;height:40px;flex-basis:40px}}
 
-.hero2{background:linear-gradient(180deg,#EAF3FB 0%,#fff 100%);padding:44px 0 36px}
-.hero2 .in{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center}
-@media(max-width:820px){.hero2 .in{grid-template-columns:1fr}.hero2 .ph{order:-1}}
-.hero2 .in>*{min-width:0}
-.hero2 .ph{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:#dfe7ef}
-.hero2 .ph img{width:100%;height:100%;object-fit:cover;object-position:66% 35%;display:block}
-.hero2 .ph .cap{position:absolute;right:8px;bottom:6px;font-size:10px;color:#fff;background:rgba(0,0,0,.35);padding:2px 6px;border-radius:3px}
-.hero2 h1 .nb{display:inline-block}
-.hero2 .btn{white-space:normal;max-width:100%;text-align:center}
-.hero2 .tag{white-space:normal;display:inline-block;background:var(--navy);color:#fff;font-size:12.5px;font-weight:700;padding:4px 12px;border-radius:4px}
-.hero2 h1{font-size:clamp(26px,5.4vw,40px);line-height:1.38;color:var(--navy);margin:14px 0 12px;font-weight:800}
-.hero2 h1 em{font-style:normal;color:var(--blue)}
-.hero2 .lead{font-size:15.5px;color:var(--ink2);margin-bottom:20px}
-.subgo{display:flex;flex-direction:column;gap:8px;margin-top:18px}
-.subgo a{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border:1px solid var(--sky2);border-radius:10px;padding:11px 14px;text-decoration:none;color:var(--navy);font-size:14px;font-weight:700}
-.subgo a small{display:block;font-weight:500;color:var(--mute);font-size:12px}
+.hero3{background:linear-gradient(160deg,#E4F0FB 0%,#F5FAFF 55%,#fff 100%);padding:40px 0 34px;overflow:hidden}
+.hero3 .in{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center}
+.hero3 .in>*{min-width:0}
+@media(max-width:860px){.hero3 .in{grid-template-columns:1fr}}
+.hero3 .tag{display:inline-block;background:var(--navy);color:#fff;font-size:12.5px;font-weight:700;padding:4px 12px;border-radius:4px;white-space:normal}
+.hero3 h1{font-size:clamp(27px,5.2vw,42px);line-height:1.36;color:var(--navy);margin:14px 0 12px;font-weight:800}
+.hero3 h1 em{font-style:normal;color:var(--blue);background:linear-gradient(transparent 68%,#FFD9BD 68%)}
+.hero3 h1 .nb{display:inline-block}
+.hero3 .lead{font-size:15.5px;color:var(--ink2);margin-bottom:16px}
+.hero3 .lead b{color:var(--navy)}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.badges span{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--sky2);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;color:var(--navy)}
+.badges svg{flex:none}
+.hero3 .btn,.wk .btn,.nen .btn{white-space:normal;max-width:100%;text-align:center;box-sizing:border-box}
+@media(max-width:520px){.hero3 .btn,.wk .btn,.nen .btn{padding:14px 18px;font-size:16px}}
+.subgo{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+@media(max-width:520px){.subgo{grid-template-columns:1fr}}
+.subgo a{display:flex;gap:10px;align-items:center;background:#fff;border:1px solid var(--sky2);border-radius:10px;padding:10px 12px;text-decoration:none;color:var(--navy);font-size:14px;font-weight:700;line-height:1.4}
+.subgo a img{width:46px;height:46px;border-radius:8px;object-fit:cover;flex:none}
+.subgo a .ic{width:46px;height:46px;border-radius:8px;background:#FFF1E6;display:flex;align-items:center;justify-content:center;flex:none}
+.subgo a small{display:block;font-weight:500;color:var(--mute);font-size:11.5px}
 .subgo a:hover{border-color:var(--blue)}
-.tools{padding:48px 0;background:#fff}
-.tools .tg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
-@media(max-width:820px){.tools .tg{grid-template-columns:1fr}}
-.tl{border:1px solid var(--line);border-radius:14px;padding:18px 16px;display:flex;flex-direction:column;background:#fff}
-.tl.main{border:2px solid var(--blue)}
-.tl .k{display:inline-block;font-size:11.5px;font-weight:700;color:var(--blue);background:var(--sky);border-radius:4px;padding:2px 8px;align-self:flex-start}
-.tl.c .k{color:#fff;background:var(--navy)}
-.tl h3{font-size:19px;color:var(--navy);margin:8px 0 4px}
-.tl .q{font-size:14px;color:var(--ink2);margin-bottom:12px;min-height:3.2em}
-.tl .smp{background:var(--sky);border-radius:10px;padding:12px;margin-bottom:12px;font-size:12.5px;color:var(--ink2)}
-.tl .smp .sl{font-size:11px;color:var(--mute)}
-.tl .smp b{display:block;font-size:20px;color:var(--navy);line-height:1.35}
-.tl .smp b.o{color:var(--orange2)}
-.tl .meta{font-size:12px;color:var(--mute);margin-bottom:12px}
-.tl .btn{margin-top:auto;width:100%;justify-content:center;font-size:15px;padding:13px 14px}
-.tl .btn.nv{background:var(--navy);box-shadow:0 4px 0 #061a2f}
-.tools .nt{font-size:12.5px;color:var(--ink2);margin-top:16px;background:var(--surface-3,#F4F7FA);border-radius:8px;padding:10px 14px}
-.bucho{padding:48px 0;background:#F4F7FA}
-.bucho .in{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:start;background:#fff;border-radius:14px;padding:22px;border:1px solid var(--line)}
+.phones{position:relative;height:500px;max-width:440px;margin:0 auto;width:100%}
+@media(max-width:860px){.phones{height:420px;max-width:340px;margin-top:8px}}
+.phone{position:absolute;width:230px;border:9px solid #14202C;border-radius:30px;background:#14202C;box-shadow:0 18px 40px rgba(11,42,74,.25);overflow:hidden}
+.phone img{display:block;width:100%;border-radius:20px}
+.phone.p1{left:0;top:0;z-index:2}
+.phone.p2{right:0;top:58px;transform:rotate(4deg);width:210px;opacity:.97}
+@media(max-width:860px){.phone{width:196px}.phone.p2{width:178px;top:50px}}
+.phones .lb{position:absolute;z-index:3;background:var(--orange);color:#fff;font-size:12px;font-weight:700;padding:5px 10px;border-radius:6px;box-shadow:0 3px 8px rgba(0,0,0,.15);white-space:nowrap}
+.phones .lb.l1{left:150px;top:-6px}
+.phones .lb.l2{right:-4px;top:40px;background:var(--navy)}
+@media(max-width:860px){.phones .lb.l1{left:120px}}
+.phones .cap{position:absolute;left:0;right:0;bottom:-4px;text-align:center;font-size:11.5px;color:var(--mute)}
+.flow3{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:30px;background:#fff;border:1px solid var(--sky2);border-radius:14px;overflow:hidden}
+@media(max-width:640px){.flow3{grid-template-columns:1fr}}
+.flow3>div{display:flex;gap:12px;align-items:center;padding:14px 16px;position:relative}
+.flow3>div+div{border-left:1px dashed var(--sky2)}
+@media(max-width:640px){.flow3>div+div{border-left:none;border-top:1px dashed var(--sky2)}}
+.flow3 .n{width:44px;height:44px;border-radius:50%;background:var(--sky);display:flex;align-items:center;justify-content:center;flex:none}
+.flow3 b{display:block;color:var(--navy);font-size:15px}
+.flow3 small{color:var(--mute);font-size:12.5px}
+.wk{padding:52px 0;background:#fff}
+.wk h2 em{font-style:normal;color:var(--blue)}
+.wk .intro{text-align:center;color:var(--ink2);font-size:15px;margin:-2px auto 26px;max-width:680px}
+.pt{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;margin:34px 0 14px}
+.pt .no{width:42px;height:42px;border-radius:10px;background:var(--orange);color:#fff;font-weight:900;font-size:20px;display:flex;align-items:center;justify-content:center}
+.pt h3{font-size:clamp(19px,2.6vw,23px);color:var(--navy);line-height:1.45}
+.pt p{font-size:14.5px;color:var(--ink2);margin-top:4px}
+.ladder{background:linear-gradient(180deg,#F5FAFF,#fff);border:1px solid var(--sky2);border-radius:16px;padding:18px 16px 14px}
+.ladder svg{width:100%;max-width:620px;height:auto;display:block;margin:0 auto}
+.tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+@media(max-width:760px){.tiers{grid-template-columns:1fr 1fr}}
+.tiers div{border-radius:10px;padding:10px 12px;font-size:13px;color:var(--ink2);background:#fff;border:1px solid var(--line)}
+.tiers div b{display:block;color:var(--navy);font-size:14.5px}
+.tiers div.on{border:2px solid var(--orange);background:#FFF8F2}
+.ax{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px;align-items:center}
+@media(max-width:760px){.ax{grid-template-columns:1fr}}
+.ax .rd{border:1px solid var(--sky2);border-radius:16px;padding:10px;background:#fff;text-align:center}
+.ax .rd img{width:100%;max-width:360px;height:auto}
+.ax .rd small{display:block;font-size:11.5px;color:var(--mute)}
+.ax ul{list-style:none;padding:0;margin:0}
+.ax li{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--ink2)}
+.ax li .i{width:36px;height:36px;border-radius:8px;background:var(--sky);display:flex;align-items:center;justify-content:center}
+.ax li b{display:block;color:var(--navy);font-size:15px}
+.ax li .g{font-size:12.5px;font-weight:700;white-space:nowrap;padding:2px 8px;border-radius:999px}
+.ax li .g.m{color:#B4470A;background:#FFE7D6}
+.ax li .g.p{color:#1F6FD1;background:var(--sky)}
+.nx{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.nx{grid-template-columns:1fr}}
+.nx>div{border-radius:14px;padding:16px;background:#fff;border:1px solid var(--line);border-top:5px solid var(--orange)}
+.nx .h{font-size:12.5px;font-weight:700;color:var(--orange2)}
+.nx b{display:block;color:var(--navy);font-size:16.5px;margin:2px 0 6px;line-height:1.45}
+.nx p{font-size:14px;color:var(--ink2)}
+.nx .ex{margin-top:8px;font-size:13px;background:#FFF8F2;border-radius:8px;padding:8px 10px;color:var(--ink2)}
+.wk .go{text-align:center;margin-top:28px}
+.nen{padding:52px 0;background:linear-gradient(180deg,#FFF7F0,#fff)}
+.nen .in{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:center}
+@media(max-width:820px){.nen .in{grid-template-columns:1fr}.nen .ph1{display:none}}
+.nen .in>*{min-width:0}
+.nen h2{text-align:left}
+@media(max-width:820px){.nen h2{text-align:center}}
+.nen .cond{font-size:13px;color:var(--ink2);background:#fff;border:1px solid #F6D9C2;border-radius:8px;padding:8px 12px;margin:12px 0}
+.bars{background:#fff;border:1px solid #F6D9C2;border-radius:14px;padding:14px}
+.bars svg{width:100%;max-width:520px;height:auto;display:block}
+.nen .src{font-size:11.5px;color:var(--mute);margin-top:6px}
+.nen .pts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 18px}
+.nen .pts div{background:#fff;border-radius:10px;padding:10px 12px;font-size:13px;color:var(--ink2);border:1px solid var(--line)}
+.nen .pts b{display:block;color:var(--navy);font-size:14.5px}
+.nen .ph1{position:relative;max-width:260px;margin:0 auto}
+.nen .ph1 .phone{position:relative;width:100%}
+.nen .btn{white-space:normal}
+.bnr{padding:46px 0;background:#F4F7FA}
+.bnr .row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+@media(max-width:820px){.bnr .row{grid-template-columns:1fr}}
+.bnr a{display:grid;grid-template-columns:1fr;text-decoration:none;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line);color:var(--navy);transition:.15s}
+.bnr a:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(11,42,74,.12)}
+.bnr .im{height:150px;overflow:hidden;position:relative;background:var(--sky)}
+.bnr .im img{width:100%;height:100%;object-fit:cover;display:block}
+.bnr .im img.ct{object-fit:contain;background:#fff;padding:6px;box-sizing:border-box}
+.bnr .im .stk{position:absolute;left:10px;top:10px;background:var(--orange);color:#fff;font-size:12px;font-weight:700;padding:3px 9px;border-radius:4px}
+.bnr .im .stk.nv{background:var(--navy)}
+.bnr .tx{padding:14px 16px 16px}
+.bnr .tx b{display:block;font-size:18px}
+.bnr .tx span{display:block;font-size:13.5px;color:var(--ink2);margin:4px 0 8px}
+.bnr .tx i{font-style:normal;font-size:12px;color:var(--mute)}
+.bnr .tx .ar{float:right;color:var(--blue);font-weight:700;font-size:14px}
+.bucho{padding:48px 0;background:#fff}
+.bucho .in{display:grid;grid-template-columns:240px 1fr;gap:24px;align-items:start;background:#F4F7FA;border-radius:16px;padding:22px;border:1px solid var(--line)}
 @media(max-width:640px){.bucho .in{grid-template-columns:1fr}}
-.bucho .in .f-av{width:120px;height:120px;font-size:13px}
+.bucho .pic{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:4/3}
+.bucho .pic img{width:100%;height:100%;object-fit:cover;object-position:40% 30%;display:block}
+.bucho .pic span{position:absolute;right:6px;bottom:5px;font-size:10px;color:#fff;background:rgba(0,0,0,.4);padding:1px 6px;border-radius:3px}
 .bucho .n{font-size:18px;font-weight:700;color:var(--navy)}
 .bucho .r{font-size:13px;color:var(--mute);margin-bottom:10px}
-.bucho blockquote{margin:0 0 12px;padding:12px 14px;background:var(--sky);border-radius:4px 12px 12px 12px;font-size:15px;color:var(--navy);font-weight:700;line-height:1.7}
+.bucho blockquote{margin:0 0 12px;padding:12px 14px;background:#fff;border-radius:4px 12px 12px 12px;font-size:15px;color:var(--navy);font-weight:700;line-height:1.7;border:1px solid var(--sky2)}
 .bucho .bio{font-size:13.5px;color:var(--ink2)}
+.bucho .qs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.bucho .qs span{font-size:12.5px;background:#fff;border:1px solid var(--sky2);color:var(--navy);border-radius:999px;padding:4px 10px}
 .bucho .lk{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:14px;font-weight:700}
 .bucho .lk a{color:var(--blue)}
-.cat{padding:48px 0;background:#fff}
+.cat{padding:48px 0;background:#F4F7FA}
 .cat .blk{margin-top:26px}
 .cat .bh{display:flex;justify-content:space-between;align-items:baseline;border-left:5px solid var(--blue);padding-left:10px;margin-bottom:12px}
 .cat .bh h3{font-size:19px;color:var(--navy)}
@@ -314,44 +391,105 @@ footer .cp{margin-top:10px;font-size:12px}
   </div>
 </header>
 <!-- HERO -->
-<section class="hero2" id="top">
+<section class="hero3" id="top">
   <div class="wrap in">
     <div>
-      <span class="tag">課長・部長クラスのための役員キャリアの診断と相談</span>
-      <h1><span class="nb">役員まで、</span><span class="nb"><em>あと何が足りないか</em>。</span><br><span class="nb">なったら、</span><span class="nb"><em>年収はいくらか</em>。</span></h1>
-      <p class="lead">役員クラスの転職支援をしているブライエッジが、2つの無料診断を用意しています。どちらも会員登録は要らず、メールアドレスだけで結果まで見られます。</p>
-      <a href="shindan.html#start" class="btn" onclick="window.dataLayer&&dataLayer.push({event:'diag_cta_click',cta_pos:'top_hero'})">役員候補度診断を受ける <small>（18問・約5分）</small><span class="ar">›</span></a>
+      <span class="tag">課長・部長クラスのための、役員キャリアの無料診断</span>
+      <h1><span class="nb">役員まで、</span><span class="nb"><em>あと何が足りないか</em>。</span><br><span class="nb">18問で、</span><span class="nb">点数と次の一手まで。</span></h1>
+      <p class="lead">事業の損益責任・経営への近さ・組織・変革の経験・専門性の<b>5つの軸</b>で今の経歴を点数にし、<b>役員までの4段階のどこにいるか</b>と、<b>次に積むべき経験</b>を出します。役員クラスの転職支援をしているブライエッジが作りました。</p>
+      <div class="badges"><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1F6FD1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>無料</span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1F6FD1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>会員登録なし</span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1F6FD1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>18問・約5分</span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1F6FD1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>結果はその場で表示</span></div>
+      <a href="shindan.html#start" class="btn" onclick="window.dataLayer&&dataLayer.push({event:'diag_cta_click',cta_pos:'top_hero'})">役員候補度診断を受ける（無料）<span class="ar">›</span></a>
       <div class="subgo">
-        <a href="nenshu.html#start" onclick="window.dataLayer&&dataLayer.push({event:'nenshu_cta_click',cta_pos:'top_hero'})"><span>年収だけ先に知りたい<small>役員年収診断：6問・約1分。公的統計で今の相場と役員の年収を出します</small></span><span>›</span></a>
-        <a href="shindan.html#consult" onclick="window.dataLayer&&dataLayer.push({event:'diag_cta_click',cta_pos:'top_hero_consult'})"><span>部長に直接聞きたい<small>無料相談・30分。転職を決めていなくても大丈夫です</small></span><span>›</span></a>
+        <a href="nenshu.html#start" onclick="window.dataLayer&&dataLayer.push({event:'nenshu_cta_click',cta_pos:'top_hero'})"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D85E0F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4l6 8 6-8M12 12v8M7 13h10M7 17h10"/></svg></span><span>年収だけ先に知りたい<small>役員年収診断・6問・約1分</small></span></a>
+        <a href="shindan.html#consult" onclick="window.dataLayer&&dataLayer.push({event:'diag_cta_click',cta_pos:'top_hero_consult'})"><img src="img/briedge-consult.jpg" alt=""><span>部長に直接聞きたい<small>無料相談・30分・オンライン</small></span></a>
       </div>
     </div>
-    <div class="ph"><img src="img/hero.jpg" alt="手を差し出して迎えるスーツ姿の男性" loading="eager"><span class="cap">※写真はイメージです</span></div>
+    <div class="phones">
+      <span class="lb l1">役員候補度診断の結果</span>
+      <div class="phone p1"><img src="img/top/res-shindan.jpg" alt="役員候補度診断の結果画面。有力候補、総合75点、次の段階まであと5点、5軸のレーダー" loading="eager"></div>
+      <span class="lb l2">役員年収診断の結果</span>
+      <div class="phone p2"><img src="img/top/res-nenshu.jpg" alt="役員年収診断の結果画面。部長級の平均 約1,490万円" loading="eager"></div>
+      <div class="cap">実際の結果画面（例：上場IT企業の部長／45〜49歳の部長・製造業）</div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="flow3">
+      <div><span class="n"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1F6FD1" stroke-width="2" stroke-linecap="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><span><b>1. 18問に答える</b><small>役職・事業の規模・経験など。ほとんど選択式で約5分</small></span></div>
+      <div><span class="n"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1F6FD1" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><b>2. メールアドレスを入れる</b><small>会員登録やパスワードは要りません</small></span></div>
+      <div><span class="n"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1F6FD1" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span><b>3. 結果をその場で見る</b><small>4段階・5軸のグラフ・次の一手。相談は希望した人だけ</small></span></div>
+    </div>
   </div>
 </section>
 
-<!-- TOOLS -->
-<section class="tools">
+<!-- WAKARU -->
+<section class="wk" id="wakaru">
+  <div class="wrap">
+    <h2><span class="sub">役員候補度診断で分かること</span>点数だけで終わらない、<em>3つの結果</em></h2>
+    <p class="intro">「有力候補」「75点」と言われても、それだけでは何をすればいいか分かりません。結果は、次の3つを1枚にまとめて出します。下は上場IT企業の部長（事業の損益責任あり）の例です。</p>
+
+    <div class="pt"><span class="no">1</span><div><h3>役員までの4段階の、どこにいるか</h3><p>総合点で4つの段階に分けます。今の位置と、次の段階まであと何点かが分かります。</p></div></div>
+    <div class="ladder"><svg viewBox="0 0 420 252" role="img" aria-label="役員までの4段階の図。基盤形成49点以下、育成途上50〜64点、有力候補65〜79点、エグゼクティブ・レディ80点以上">
+<rect x="8" y="192" width="96" height="50" rx="5" fill="#D6E8F7"/>
+<rect x="112" y="152" width="96" height="90" rx="5" fill="#A9CDF0"/>
+<rect x="216" y="112" width="96" height="130" rx="5" fill="#4F92DF"/>
+<rect x="320" y="72" width="96" height="170" rx="5" fill="#0B2A4A"/>
+<text x="56" y="214" text-anchor="middle" font-size="15" font-weight="700" fill="#0B2A4A">基盤形成</text><text x="56" y="233" text-anchor="middle" font-size="13" fill="#0B2A4A">〜49点</text>
+<text x="160" y="176" text-anchor="middle" font-size="15" font-weight="700" fill="#0B2A4A">育成途上</text><text x="160" y="195" text-anchor="middle" font-size="13" fill="#0B2A4A">50〜64点</text>
+<text x="264" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">有力候補</text><text x="264" y="155" text-anchor="middle" font-size="13" fill="#fff">65〜79点</text>
+<text x="368" y="96" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">エグゼク</text><text x="368" y="113" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">ティブ・</text><text x="368" y="130" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">レディ</text><text x="368" y="150" text-anchor="middle" font-size="13" fill="#fff">80点〜</text>
+<path d="M368 34l8 14h-16z" fill="#F2711C"/><text x="368" y="64" text-anchor="middle" font-size="12.5" font-weight="700" fill="#D85E0F">役員に手が届く</text>
+<rect x="114" y="104" width="92" height="38" rx="6" fill="#fff" stroke="#7C8894" stroke-width="1.3"/><text x="160" y="119" text-anchor="middle" font-size="11.5" fill="#4B5A68">メーカー課長の例</text><text x="160" y="136" text-anchor="middle" font-size="13" font-weight="700" fill="#0B2A4A">54点</text><path d="M154 142h12l-6 8z" fill="#7C8894"/>
+<rect x="210" y="58" width="108" height="42" rx="6" fill="#F2711C"/><text x="264" y="74" text-anchor="middle" font-size="11.5" fill="#fff">上場IT部長の例</text><text x="264" y="92" text-anchor="middle" font-size="13.5" font-weight="700" fill="#fff">75点・あと5点</text><path d="M258 100h12l-6 8z" fill="#F2711C"/>
+<path d="M4 243H416" stroke="#DCE3EA" stroke-width="2"/>
+</svg>
+      <div class="tiers">
+        <div><b>基盤形成</b>役員に要る経験の多くはこれから。最初に取る経験を決める段階</div>
+        <div><b>育成途上</b>強みはある。足りない軸を3年ほどで埋める段階</div>
+        <div class="on"><b>有力候補</b>社内外で候補に挙がる位置。1〜2つの軸を埋めれば届く</div>
+        <div><b>エグゼクティブ・レディ</b>今の経験で役員ポストに手が届く。動き方と時期の段階</div>
+      </div>
+    </div>
+
+    <div class="pt"><span class="no">2</span><div><h3>5つの軸のうち、何が足りないか</h3><p>役員に求められる経験を5つに分け、役員の目標の形（点線）と、あなたの形（青）を重ねて見せます。</p></div></div>
+    <div class="ax">
+      <div class="rd"><img src="img/top/res-radar.jpg" alt="5軸のレーダーチャート。青があなた、オレンジの点線が役員の目標" loading="lazy"><small>実際の結果画面のレーダー（上場IT企業の部長の例）</small></div>
+      <ul><li><span class="i"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F6FD1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18l5-6 4 3 7-9"/><path d="M15 6h5v5"/></svg></span><span><b>事業・PL責任</b>売上と利益に責任を持ってきた事業の大きさ</span><span class="g m">目標との差 −7</span></li><li><span class="i"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F6FD1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></span><span><b>経営への近さ</b>経営会議や会社の意思決定に、どれだけ近い場所にいるか</span><span class="g m">目標との差 −19</span></li><li><span class="i"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F6FD1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c1-3 3-5 6-5s5 2 6 5M12 20c1-3 3-5 6-5"/></svg></span><span><b>組織マネジメント</b>率いてきた人数と、管理職を束ねた経験</span><span class="g p">目標との差 ＋4</span></li><li><span class="i"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F6FD1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="4"/></svg></span><span><b>事業フェーズ・変革</b>立ち上げ・再建・M&Aなど、変化の大きい場面の経験</span><span class="g m">目標との差 −30</span></li><li><span class="i"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F6FD1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></span><span><b>専門・市場価値</b>社外からも名前で声がかかる専門性</span><span class="g p">目標との差 ＋8</span></li></ul>
+    </div>
+
+    <div class="pt"><span class="no">3</span><div><h3>次に積むべき経験を、2つ</h3><p>目標との差が大きく、役員の選考で重く見られる軸から2つ選び、埋め方の例まで書きます。この例では「経営への近さ」と「事業フェーズ・変革」でした。</p></div></div>
+    <div class="nx">
+      <div><span class="h">次の一手 1｜経営への近さ</span><b>報告する立場から、経営の判断を動かす立場へ</b><p>経営会議に出ていても、決める側の一歩外にいる状態です。論点と打ち手を自分から持ち込み、議論を動かす側に回る経験を積みます。</p><div class="ex">埋め方の例：役員の直下で、意思決定の過程に入る</div></div>
+      <div><span class="h">次の一手 2｜事業フェーズ・変革</span><b>立ち上げ・再建・M&Aの場面を、主体で経験する</b><p>連続的な改善の延長では届かない軸です。変化の大きい場に入り、修羅場での意思決定を自分でやった経験が次の壁を越えます。</p><div class="ex">埋め方の例：拡大期の事業に身を置き、揺れる状況で実行を担い切る</div></div>
+    </div>
+    <div class="go"><a href="shindan.html#start" class="btn" onclick="window.dataLayer&&dataLayer.push({event:'diag_cta_click',cta_pos:'top_wakaru'})">自分の結果を見る（18問・約5分）<span class="ar">›</span></a></div>
+  </div>
+</section>
+
+<!-- NENSHU -->
+<section class="nen" id="nenshu">
+  <div class="wrap in">
+    <div>
+      <h2><span class="sub" style="color:#D85E0F">役員年収診断</span>役員になったら、年収はいくら上がるか</h2>
+      <p style="font-size:15px;color:var(--ink2)">今の役職・年齢・会社の規模・業種・年収の6問で、同じ条件の人の平均と、役員になった場合の年収の幅を、国の統計から出します。</p>
+      <div class="cond">例の条件：部長／45〜49歳／従業員1,000〜2,999人／製造業／今の年収 1,200〜1,500万円</div>
+      <div class="bars"><svg viewBox="0 0 360 232" role="img" aria-label="年収の比較。あなたの年収 約1,350万円、同じ条件の部長級の平均 約1,490万円、役員になった場合 約2,120〜2,160万円"><text x="0" y="16" font-size="14" font-weight="700" fill="#0B2A4A">あなたの年収</text><text x="360" y="16" text-anchor="end" font-size="15" font-weight="800" fill="#0B2A4A">約1,350万円</text><text x="0" y="32" font-size="11" fill="#7C8894">選んだ帯の真ん中</text><rect x="0" y="39" width="360" height="20" rx="4" fill="#F2F5F8"/><rect x="0" y="39" width="211" height="20" rx="4" fill="#A9CDF0"/><text x="0" y="92" font-size="14" font-weight="700" fill="#0B2A4A">同じ条件の部長級の平均</text><text x="360" y="92" text-anchor="end" font-size="15" font-weight="800" fill="#0B2A4A">約1,490万円</text><text x="0" y="108" font-size="11" fill="#7C8894">厚生労働省 賃金構造基本統計調査（令和7年）</text><rect x="0" y="115" width="360" height="20" rx="4" fill="#F2F5F8"/><rect x="0" y="115" width="233" height="20" rx="4" fill="#1F6FD1"/><text x="0" y="168" font-size="14" font-weight="700" fill="#0B2A4A">役員になった場合</text><text x="360" y="168" text-anchor="end" font-size="15" font-weight="800" fill="#D85E0F">約2,120〜2,160万円</text><text x="0" y="184" font-size="11" fill="#7C8894">人事院：専任の執行役員と取締役の平均（同規模）</text><rect x="0" y="191" width="360" height="20" rx="4" fill="#F2F5F8"/><rect x="0" y="191" width="332" height="20" rx="4" fill="#F2711C"/><rect x="332" y="191" width="6" height="20" fill="#F2711C" opacity=".45"/><text x="360" y="230" text-anchor="end" font-size="12.5" font-weight="700" fill="#D85E0F">今の年収から ＋770〜810万円</text></svg></div>
+      <p class="src">数字は実際の診断結果の例です。役員の幅は人事院の調査（500人以上の会社）、500人未満は労務行政研究所の調査を使います。個人の年収を保証するものではありません。</p>
+      <div class="pts"><div><b>今の年収は相場より高いか低いか</b>同じ年齢・規模・業種の部長級と比べます</div><div><b>役員になると、いくら上がるか</b>今の年収からの差額まで出します</div></div>
+      <a href="nenshu.html#start" class="btn" onclick="window.dataLayer&&dataLayer.push({event:'nenshu_cta_click',cta_pos:'top_nenshu'})">役員年収診断を受ける（6問・約1分）<span class="ar">›</span></a>
+    </div>
+    <div class="ph1"><div class="phone"><img src="img/top/res-nenshu.jpg" alt="役員年収診断の結果画面" loading="lazy"></div></div>
+  </div>
+</section>
+
+<!-- TOOLS BANNER -->
+<section class="bnr">
   <div class="wrap">
     <h2><span class="sub">診断と相談</span>知りたいことから選んでください</h2>
-    <div class="tg">
-      <div class="tl main"><span class="k">まず受けてほしい診断</span>
-        <h3>役員候補度診断</h3><p class="q">役員まで、あと何が足りないか。5つの軸で点数にして、次に積む経験まで出します。</p>
-        <div class="smp"><span class="sl">結果の見本（上場IT企業の部長・事業の損益責任あり）</span><b>有力候補　75点</b>強み：組織マネジメント／次の一手：経営への近さ</div>
-        <div class="meta">18問・約5分／メールアドレスで結果を表示</div>
-        <a href="shindan.html#start" class="btn" onclick="window.dataLayer&&dataLayer.push({event:'diag_cta_click',cta_pos:'top_tools'})">役員候補度診断を受ける ›</a></div>
-      <div class="tl"><span class="k">お金の目安</span>
-        <h3>役員年収診断</h3><p class="q">役員になったら、年収はいくらか。今の相場と、役員になった場合の幅を出します。</p>
-        <div class="smp"><span class="sl">結果の見本（部長・45〜49歳・従業員1,000〜2,999人・製造業）</span><b>今の相場　約1,490万円</b><b class="o">役員になった場合　約2,120〜2,160万円</b></div>
-        <div class="meta">6問・約1分／厚生労働省・人事院などの公的統計で算出</div>
-        <a href="nenshu.html#start" class="btn" onclick="window.dataLayer&&dataLayer.push({event:'nenshu_cta_click',cta_pos:'top_tools'})">役員年収診断を受ける ›</a></div>
-      <div class="tl c"><span class="k">人に聞く</span>
-        <h3>部長に相談する</h3><p class="q">診断の結果を、役員クラスの転職を担当している部長と一緒に読み解きます。</p>
-        <div class="smp"><span class="sl">相談でよく聞かれること</span>今の経歴で狙える役職と年収の幅／社内で上がるか外に出るか／いつ動くか</div>
-        <div class="meta">無料・30分・オンライン／秘密厳守。現職に知られることはありません</div>
-        <a href="shindan.html#consult" class="btn nv" onclick="window.dataLayer&&dataLayer.push({event:'diag_cta_click',cta_pos:'top_tools_consult'})">無料で相談する ›</a></div>
+    <div class="row">
+      <a href="shindan.html#start" onclick="window.dataLayer&&dataLayer.push({event:'diag_cta_click',cta_pos:'top_tools'})"><div class="im"><img class="ct" src="img/top/res-radar.jpg" alt="" loading="eager"><span class="stk">まず受けてほしい</span></div><div class="tx"><b>役員候補度診断</b><span>役員まであと何が足りないか。4段階・5軸・次の一手</span><i>18問・約5分</i><span class="ar">受ける ›</span></div></a>
+      <a href="nenshu.html#start" onclick="window.dataLayer&&dataLayer.push({event:'nenshu_cta_click',cta_pos:'top_tools'})"><div class="im"><img class="ct" src="img/top/res-yakuin-nenshu.jpg" alt="" loading="eager"><span class="stk">お金の目安</span></div><div class="tx"><b>役員年収診断</b><span>今の相場と、役員になった場合の年収の幅</span><i>6問・約1分</i><span class="ar">受ける ›</span></div></a>
+      <a href="shindan.html#consult" onclick="window.dataLayer&&dataLayer.push({event:'diag_cta_click',cta_pos:'top_tools_consult'})"><div class="im"><img src="img/briedge-consult.jpg" alt="" loading="lazy" style="object-position:50% 30%"><span class="stk nv">人に聞く</span></div><div class="tx"><b>部長に相談する</b><span>結果を、役員クラスの転職を担当する部長と読み解く</span><i>無料・30分・オンライン／秘密厳守</i><span class="ar">相談する ›</span></div></a>
     </div>
-    <p class="nt">転職サイトの診断は、結果を見るのに会員登録が要るものが多いです。この2つは会員登録なしで、メールアドレスを入れれば結果まで見られます。</p>
   </div>
 </section>
 
@@ -360,12 +498,13 @@ footer .cp{margin-top:10px;font-size:12px}
   <div class="wrap">
     <h2><span class="sub">答えている人</span>記事も相談も、役員クラスの転職を担当する部長が答えています</h2>
     <div class="in">
-      <div class="f-av">ハイクラス担当部長<br>写真</div>
+      <div class="pic"><img src="img/briedge-consult.jpg" alt="ブライエッジのコンサルタント" loading="lazy"><span>※写真はイメージです</span></div>
       <div>
         <div class="n">【仮：氏名】</div>
         <div class="r">ブライエッジ株式会社 ハイクラス担当部長</div>
         <blockquote>【要確認：本人の言葉】役員になれるかは、今の役職より「次に何を取りにいくか」で決まります。</blockquote>
         <p class="bio">【要確認：経歴】役員・経営幹部クラスの転職支援◯年。これまで◯◯名の役員・事業部長クラスの決定に関わる。製造・IT・金融の経営幹部を中心に担当。</p>
+        <div class="qs"><span>今の経歴で狙える役職と年収</span><span>社内で上がるか、外に出るか</span><span>いつ動くか</span></div>
         <div class="lk"><a href="about/">部長と編集室について ›</a><a href="shindan.html#consult" onclick="window.dataLayer&&dataLayer.push({event:'diag_cta_click',cta_pos:'top_bucho'})">この部長に相談する ›</a></div>
       </div>
     </div>
