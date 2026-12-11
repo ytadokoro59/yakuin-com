@@ -377,6 +377,86 @@ footer .cp{margin-top:10px;font-size:12px}
 .final2 .two{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .final2 .two .btn{min-width:260px;justify-content:center}
 .final2 .two .btn.wt{background:#fff;color:var(--navy);box-shadow:0 4px 0 #9FB6CF}
+
+/* ===== スマホ優先の調整 ===== */
+.hero3{position:relative}
+.hero3 .hbg{position:absolute;inset:0;background:url(img/hero.jpg) 70% 30%/cover no-repeat;opacity:.16;pointer-events:none}
+.hero3 .hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,0) 40%,#fff 100%)}
+.hero3 .wrap{position:relative}
+.hh{position:relative}
+.mph,.mph-l{display:none}
+@media(max-width:860px){
+ .hero3{padding:18px 0 24px}
+ .hero3 .hbg{opacity:.30;background-position:80% 0;background-size:auto 430px}
+ .hero3 .hbg::after{background:linear-gradient(90deg,rgba(238,245,252,.92) 0%,rgba(238,245,252,.75) 52%,rgba(238,245,252,.15) 100%),linear-gradient(180deg,rgba(255,255,255,0) 300px,#fff 470px)}
+ .phones{display:none}
+ .mph{display:block;position:absolute;right:-4px;top:-2px;width:104px;border:6px solid #14202C;border-radius:18px;background:#14202C;overflow:hidden;transform:rotate(5deg);box-shadow:0 12px 26px rgba(11,42,74,.28)}
+ .mph img{display:block;width:100%;border-radius:12px}
+ .mph-l{display:block;position:absolute;right:4px;top:-10px;z-index:2;background:var(--orange);color:#fff;font-size:10.5px;font-weight:700;padding:3px 8px;border-radius:5px;transform:rotate(5deg)}
+ .hero3 .tag{font-size:11.5px;padding:3px 10px}
+ .hero3 h1{font-size:27px;line-height:1.38;max-width:66%;margin:12px 0 14px}
+ .hh{min-height:212px}
+ .hero3 .lead{font-size:14px;line-height:1.75;margin-bottom:12px}
+ .badges{gap:6px;margin-bottom:14px}
+ .badges span{font-size:12px;padding:4px 9px}
+ .subgo{margin-top:12px}
+}
+@media(max-width:640px){
+ .flow3{grid-template-columns:repeat(3,1fr);margin-top:18px}
+ .flow3>div{flex-direction:column;text-align:center;gap:6px;padding:12px 6px}
+ .flow3>div+div{border-top:none;border-left:1px dashed var(--sky2)}
+ .flow3 .n{width:38px;height:38px}
+ .flow3 b{font-size:12.5px}
+ .flow3 small{display:block;font-size:10.5px;line-height:1.5}
+ .wk,.nen,.bnr,.bucho,.cat{padding:36px 0}
+ .wk .intro{font-size:13.5px;margin-bottom:10px;text-align:left}
+ .pt{margin:26px 0 10px;gap:10px}
+ .pt .no{width:34px;height:34px;font-size:17px;border-radius:8px}
+ .pt h3{font-size:18px}
+ .pt p{font-size:13.5px}
+ .ladder{padding:12px 8px 10px}
+ .tiers{grid-template-columns:1fr;gap:6px}
+ .tiers div{display:grid;grid-template-columns:112px 1fr;gap:8px;align-items:center;padding:8px 10px;font-size:12.5px;line-height:1.55}
+ .tiers div b{font-size:13.5px}
+ .ax .rd img{max-width:250px}
+ .ax li{gap:8px;padding:8px 0;font-size:12.5px;line-height:1.55}
+ .ax li b{font-size:14px}
+ .ax li .i{width:30px;height:30px}
+ .ax li .g{font-size:11px;padding:2px 6px}
+ .nx>div{padding:13px}
+ .nx b{font-size:15px}
+ .nx p{font-size:13.5px}
+ .nen .cond{font-size:12px}
+ .nen .pts div{font-size:12px}
+ .nen .pts b{font-size:13px}
+}
+@media(max-width:820px){
+ .bnr .row{gap:10px;margin-top:14px}
+ .bnr a{grid-template-columns:112px 1fr}
+ .bnr .im{height:auto;min-height:112px}
+ .bnr .im .stk{font-size:10px;left:5px;top:5px;padding:2px 6px}
+ .bnr .tx{padding:10px 12px}
+ .bnr .tx b{font-size:16px}
+ .bnr .tx span{font-size:12.5px;margin:2px 0 4px;line-height:1.5}
+ .bucho .in{grid-template-columns:76px 1fr;gap:4px 12px;padding:14px;align-items:center}
+ .bucho .bd{display:contents}
+ .bucho .pic{aspect-ratio:1/1;border-radius:50%;grid-row:1/3}
+ .bucho .n{grid-column:2;align-self:end;font-size:16px}
+ .bucho .r{grid-column:2;align-self:start;margin:0;font-size:12px}
+ .bucho blockquote,.bucho .bio,.bucho .qs,.bucho .lk{grid-column:1/-1}
+ .bucho blockquote{margin-top:8px}
+ .op .ph{aspect-ratio:16/9}
+ .bucho .pic span{display:none}
+ .bucho blockquote{font-size:14px;padding:10px 12px}
+ .bucho .bio{font-size:12.5px}
+ .cat .cards{gap:8px}
+ .cat .card{display:grid;grid-template-columns:96px 1fr;grid-template-rows:auto 1fr;column-gap:12px;padding:8px}
+ .cat .card .th{grid-row:1/3;aspect-ratio:1/1;border-radius:6px}
+ .cat .card .cl{padding:2px 0 0}
+ .cat .card .tt{padding:2px 0 0;font-size:13.5px}
+ .cat .card .ds{display:none}
+ .cat .bh h3{font-size:17px}
+}
 </style>
 </head>
 <body>
@@ -392,10 +472,11 @@ footer .cp{margin-top:10px;font-size:12px}
 </header>
 <!-- HERO -->
 <section class="hero3" id="top">
+  <div class="hbg"></div>
   <div class="wrap in">
     <div>
       <span class="tag">課長・部長クラスのための、役員キャリアの無料診断</span>
-      <h1><span class="nb">役員まで、</span><span class="nb"><em>あと何が足りないか</em>。</span><br><span class="nb">18問で、</span><span class="nb">点数と次の一手まで。</span></h1>
+      <div class="hh"><h1><span class="nb">役員まで、</span><em><span class="nb">あと何が</span><span class="nb">足りないか</span></em>。<br><span class="nb">18問で、</span><span class="nb">点数と</span><span class="nb">次の一手まで。</span></h1><span class="mph-l">実際の結果</span><div class="mph"><img src="img/top/res-shindan.jpg" alt="役員候補度診断の結果画面の例" loading="eager"></div></div>
       <p class="lead">事業の損益責任・経営への近さ・組織・変革の経験・専門性の<b>5つの軸</b>で今の経歴を点数にし、<b>役員までの4段階のどこにいるか</b>と、<b>次に積むべき経験</b>を出します。役員クラスの転職支援をしているブライエッジが作りました。</p>
       <div class="badges"><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1F6FD1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>無料</span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1F6FD1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>会員登録なし</span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1F6FD1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>18問・約5分</span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1F6FD1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>結果はその場で表示</span></div>
       <a href="shindan.html#start" class="btn" onclick="window.dataLayer&&dataLayer.push({event:'diag_cta_click',cta_pos:'top_hero'})">役員候補度診断を受ける（無料）<span class="ar">›</span></a>
@@ -484,7 +565,7 @@ footer .cp{margin-top:10px;font-size:12px}
 <!-- TOOLS BANNER -->
 <section class="bnr">
   <div class="wrap">
-    <h2><span class="sub">診断と相談</span>知りたいことから選んでください</h2>
+    <h2><span class="sub">診断と相談</span>知りたいことから選ぶ</h2>
     <div class="row">
       <a href="shindan.html#start" onclick="window.dataLayer&&dataLayer.push({event:'diag_cta_click',cta_pos:'top_tools'})"><div class="im"><img class="ct" src="img/top/res-radar.jpg" alt="" loading="eager"><span class="stk">まず受けてほしい</span></div><div class="tx"><b>役員候補度診断</b><span>役員まであと何が足りないか。4段階・5軸・次の一手</span><i>18問・約5分</i><span class="ar">受ける ›</span></div></a>
       <a href="nenshu.html#start" onclick="window.dataLayer&&dataLayer.push({event:'nenshu_cta_click',cta_pos:'top_tools'})"><div class="im"><img class="ct" src="img/top/res-yakuin-nenshu.jpg" alt="" loading="eager"><span class="stk">お金の目安</span></div><div class="tx"><b>役員年収診断</b><span>今の相場と、役員になった場合の年収の幅</span><i>6問・約1分</i><span class="ar">受ける ›</span></div></a>
@@ -496,10 +577,10 @@ footer .cp{margin-top:10px;font-size:12px}
 <!-- BUCHO -->
 <section class="bucho">
   <div class="wrap">
-    <h2><span class="sub">答えている人</span>記事も相談も、役員クラスの転職を担当する部長が答えています</h2>
+    <h2><span class="sub">答えている人</span>記事も相談も、<span class="nb">役員クラス担当の部長が答えます</span></h2>
     <div class="in">
       <div class="pic"><img src="img/briedge-consult.jpg" alt="ブライエッジのコンサルタント" loading="lazy"><span>※写真はイメージです</span></div>
-      <div>
+      <div class="bd">
         <div class="n">【仮：氏名】</div>
         <div class="r">ブライエッジ株式会社 ハイクラス担当部長</div>
         <blockquote>【要確認：本人の言葉】役員になれるかは、今の役職より「次に何を取りにいくか」で決まります。</blockquote>
@@ -524,7 +605,7 @@ footer .cp{margin-top:10px;font-size:12px}
   <div class="wrap">
     <h2><span class="sub">運営・監修</span>役員クラスの紹介を手がける会社が、設計しています</h2>
     <div class="in">
-      <div class="ph"><img src="img/briedge-consult.jpg" alt="ブライエッジのコンサルタントとの面談の様子" loading="lazy"></div>
+      <div class="ph"><img src="img/briedge-entrance.jpg" alt="ブライエッジ株式会社の受付" loading="lazy"></div>
       <div>
         <h3>ブライエッジ株式会社</h3>
         <p>エグゼクティブサーチ・人材紹介・人事制度構築を手がける会社です。役員・経営幹部クラスの転職支援で蓄積した「何が問われ、誰が到達するか」の知見をもとに、設問とコメントを設計・監修しています。</p>
